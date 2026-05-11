@@ -27,7 +27,8 @@ pip install -r requirements.txt
 
 6. Hozzunk létre egy .env fájlt a projekt mappájában. 
 Nyissunk egy böngészőt, és navigáljunk a https://console.groq.com/home oldalra, ahol bejelentkezés után generáljunk egy API kulcsot.
-A kulcsot a projekt könyvtárában lévő .env fájlba, a "GROQ_API_KEY" változó értékének adjuk meg (másoljuk be a generált az "=" karakter után)
+A projekt könyvtárában lévő .env fájlba írjuk bele, hogy "GROQ_API_KEY=".
+Ez létrehozza a GROQ_API_KEY nevű környezeti változót. Ennek a változónak értékként adjuk meg (másoljuk be a generált kulcsot az "=" karakter után)
 
 7. Amint mindezzel megvagyunk, az Anaconda Promptban futtassuk a következő parancsot:
 python chatbot.py
